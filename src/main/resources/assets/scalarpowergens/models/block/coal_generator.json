@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "scalarpowergens:block/machine_top",
+    "bottom": "scalarpowergens:block/machine_bottom",
+    "side": "scalarpowergens:block/machine_side",
+    "front": "scalarpowergens:block/coal_generator"
+  }
+}
+
